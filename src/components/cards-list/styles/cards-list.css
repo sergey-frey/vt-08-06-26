@@ -1,0 +1,18 @@
+.cards_list {
+    margin-top: clamp(30px, 18px + 3.42vw, 60px);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: clamp(16px, 10px + 1.6vw, 30px);
+}
+
+@media (max-width: 900px) {
+    .cards_list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .cards_list {
+        grid-template-columns: 1fr;
+    }
+}

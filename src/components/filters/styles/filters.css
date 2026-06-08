@@ -1,0 +1,21 @@
+.filter_button {
+    display: flex;
+    gap: 4px;
+    padding: 10px 20px;
+    font-weight: 700;
+    color: var(--gray-600);
+    height: 46px;
+
+    border-width: 1px;
+    border-style: solid;
+    border-radius: 4px;
+
+    .filter_button__count {
+        font-weight: 900;
+    }
+}
+
+.filter_button-active {
+    color: var(--primary);
+    border-color: var(--primary);
+}

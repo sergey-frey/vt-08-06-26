@@ -1,0 +1,67 @@
+/* lato-latin-400-normal */
+@font-face {
+    font-family: "Lato";
+    font-style: normal;
+    font-weight: 400;
+    src:
+        url("/lato/webfonts/lato-latin-400-normal.woff2") format("woff2"),
+        url("/lato/webfonts/latin-400-normal.woff") format("woff");
+}
+
+/* lato-latin-700-normal */
+@font-face {
+    font-family: "Lato";
+    font-style: normal;
+    font-weight: 700;
+    src:
+        url("/lato/webfonts/lato-latin-700-normal.woff2") format("woff2"),
+        url("/lato/webfonts/lato-latin-700-normal.woff") format("woff");
+}
+
+/* lato-latin-900-normal */
+@font-face {
+    font-family: "Lato";
+    font-style: normal;
+    font-weight: 900;
+    src:
+        url("/lato/webfonts/lato-latin-900-normal.woff2") format("woff2"),
+        url("/lato/webfonts/lato-latin-900-normal.woff") format("woff");
+}
+
+.h1 {
+    font-size: clamp(24px, 15px + 2.51vw, 46px);
+    font-weight: 900;
+    line-height: 130%;
+}
+
+.h2 {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 150%;
+}
+
+.h3 {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 150%;
+}
+
+.text-xs {
+    font-size: 10px;
+    line-height: 150%;
+}
+
+.text-sm {
+    font-size: 14px;
+    line-height: 150%;
+}
+
+.text-base {
+    font-size: 16px;
+    line-height: 160%;
+}
+
+.text-lg {
+    font-size: 18px;
+    line-height: 150%;
+}
